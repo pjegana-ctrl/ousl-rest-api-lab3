@@ -79,4 +79,3 @@ jobs:
         run: |
           docker tag ousl-student-api:${{ github.sha }} $ECR_REGISTRY/ousl-student-api:${{ github.sha }}
           docker push $ECR_REGISTRY/ousl-student-api:${{ github.sha }}
-```
